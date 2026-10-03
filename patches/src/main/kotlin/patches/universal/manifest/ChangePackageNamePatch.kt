@@ -42,6 +42,12 @@ val changePackageNamePatch = resourcePatch(
         title = "Update components",
         description = "Expand relative activity/service/receiver/provider names to the original package so components keep resolving after the rename.",
     )
+    val removeSharedUserId by booleanOption(
+        key = "removeSharedUserId",
+        default = true,
+        title = "Remove Shared User ID",
+        description = "Removes any shared user id in the manifest. Fixes install errors from differing signing keys and isolates the clone.",
+    )
 
     execute {
         val logger = Logger.getLogger(this::class.java.name)
@@ -202,6 +208,11 @@ val changePackageNamePatch = resourcePatch(
                     componentsPatched++
                 }
                 if (componentsPatched > 0) logger.info("Expanded $componentsPatched relative component name(s) to $original")
+            }
+
+            if (removeSharedUserId == true) {
+                // remove android:sharedUserId attributes for compatibility if it exists
+                manifestEl.removeAttribute("android:sharedUserId")
             }
 
             logger.info("Change Package Name finished: $original -> $newPackage (providers=$providersPatched, perms=$permsPatched, components=$componentsPatched)")
