@@ -2631,6 +2631,15 @@
       "options": []
     },
     {
+      "name": "Disable Account Addition",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Disable Activity Start",
       "description": null,
       "default": false,
@@ -2922,6 +2931,15 @@
       "options": []
     },
     {
+      "name": "Disable Camera Auto Focus",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Disable Camera Preview",
       "description": null,
       "default": false,
@@ -2935,6 +2953,15 @@
       "description": "Silences the camera shutter and video-record sounds by neutralizing MediaActionSound.play(...) and Camera.playSound(...).",
       "default": false,
       "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable Clipboard Read",
+      "description": null,
+      "default": false,
+      "category": "Force",
       "dependencies": [],
       "compatiblePackages": null,
       "options": []
@@ -3263,6 +3290,15 @@
     },
     {
       "name": "Disable Media Recording",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable Media Scanner Scan",
       "description": null,
       "default": false,
       "category": "Disable",
@@ -4784,6 +4820,15 @@
       "options": []
     },
     {
+      "name": "Force Location Enabled",
+      "description": null,
+      "default": false,
+      "category": "Force",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Force Max Brightness",
       "description": "Forces the system screen brightness setting to a chosen value (default 255) so apps that read it cannot dim or restrict the screen.",
       "default": false,
@@ -4814,6 +4859,15 @@
     {
       "name": "Force Multi-SIM",
       "description": "Makes TelephonyManager.isMultiSimEnabled() report true so apps that require multiple SIMs run on single-SIM devices.",
+      "default": false,
+      "category": "Force",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Force Network Connected",
+      "description": null,
       "default": false,
       "category": "Force",
       "dependencies": [],
