@@ -1524,6 +1524,24 @@
       "options": []
     },
     {
+      "name": "Block AppLovin Init",
+      "description": null,
+      "default": false,
+      "category": "Unity",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block AppLovin Mediation Debugger",
+      "description": null,
+      "default": false,
+      "category": "Unity",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Block Appodeal",
       "description": null,
       "default": false,
@@ -1601,6 +1619,15 @@
       "description": null,
       "default": false,
       "category": "Telemetry",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block BidMachine via Unity",
+      "description": null,
+      "default": false,
+      "category": "Unity",
       "dependencies": [],
       "compatiblePackages": null,
       "options": []
@@ -1860,6 +1887,15 @@
       "options": []
     },
     {
+      "name": "Block Fyber via Unity",
+      "description": null,
+      "default": false,
+      "category": "Unity",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Block GMS Tracking",
       "description": "Blocks Google activity recognition and geofencing so apps cannot track movement or location zones",
       "default": false,
@@ -1955,6 +1991,15 @@
       "description": null,
       "default": false,
       "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block InMobi via Unity",
+      "description": null,
+      "default": false,
+      "category": "Unity",
       "dependencies": [],
       "compatiblePackages": null,
       "options": []
@@ -2096,6 +2141,15 @@
       "options": []
     },
     {
+      "name": "Block Mintegral via Unity",
+      "description": null,
+      "default": false,
+      "category": "Unity",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Block Mixpanel",
       "description": null,
       "default": false,
@@ -2118,6 +2172,24 @@
       "description": "Stops the MoEngage SDK so events and profile traits never reach its engagement cloud",
       "default": false,
       "category": "Telemetry",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block Moloco Ad Loading",
+      "description": null,
+      "default": false,
+      "category": "Unity",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block Moloco SDK Init",
+      "description": null,
+      "default": false,
+      "category": "Unity",
       "dependencies": [],
       "compatiblePackages": null,
       "options": []
@@ -2495,6 +2567,15 @@
       "options": []
     },
     {
+      "name": "Block TikTok IAP Init",
+      "description": null,
+      "default": false,
+      "category": "Unity",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Block Treasure Data",
       "description": null,
       "default": false,
@@ -2513,6 +2594,15 @@
       "options": []
     },
     {
+      "name": "Block Unity Ads Gateway",
+      "description": null,
+      "default": false,
+      "category": "Unity",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Block Unity Ads Init",
       "description": null,
       "default": false,
@@ -2522,10 +2612,244 @@
       "options": []
     },
     {
+      "name": "Block Unity Ads Load",
+      "description": null,
+      "default": false,
+      "category": "Unity",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block Unity Ads Show",
+      "description": null,
+      "default": false,
+      "category": "Unity",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block Unity Ads Token Request",
+      "description": null,
+      "default": false,
+      "category": "Unity",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block Unity Ads Viewer",
+      "description": null,
+      "default": false,
+      "category": "Unity",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Block Unity Analytics",
       "description": null,
       "default": false,
       "category": "Telemetry",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block Unity Banner Cache",
+      "description": null,
+      "default": false,
+      "category": "Unity",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block Unity Clipboard Write",
+      "description": null,
+      "default": false,
+      "category": "Unity",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block Unity Interstitial Load",
+      "description": null,
+      "default": false,
+      "category": "Unity",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block Unity Interstitial Show",
+      "description": null,
+      "default": false,
+      "category": "Unity",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block Unity Logger Disable",
+      "description": null,
+      "default": false,
+      "category": "Unity",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block Unity Monetization Events",
+      "description": null,
+      "default": false,
+      "category": "Unity",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block Unity Native Library Load",
+      "description": null,
+      "default": false,
+      "category": "Unity",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block Unity OMID Measurement",
+      "description": null,
+      "default": false,
+      "category": "Unity",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block Unity Player Destroy",
+      "description": null,
+      "default": false,
+      "category": "Unity",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block Unity Player Pause",
+      "description": null,
+      "default": false,
+      "category": "Unity",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block Unity Player Quit",
+      "description": null,
+      "default": false,
+      "category": "Unity",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block Unity Player Resume",
+      "description": null,
+      "default": false,
+      "category": "Unity",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block Unity Player Shutdown",
+      "description": null,
+      "default": false,
+      "category": "Unity",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block Unity Rewarded Ad Load",
+      "description": null,
+      "default": false,
+      "category": "Unity",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block Unity Rewarded Ad Show",
+      "description": null,
+      "default": false,
+      "category": "Unity",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block Unity Screen Brightness Set",
+      "description": null,
+      "default": false,
+      "category": "Unity",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block Unity Send Message",
+      "description": null,
+      "default": false,
+      "category": "Unity",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block Unity Services Init",
+      "description": null,
+      "default": false,
+      "category": "Unity",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block Unity Soft Input",
+      "description": null,
+      "default": false,
+      "category": "Unity",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block Unity Store Billing",
+      "description": null,
+      "default": false,
+      "category": "Unity",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block Unity Store Monitor",
+      "description": null,
+      "default": false,
+      "category": "Unity",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block UserCentrics Init",
+      "description": null,
+      "default": false,
+      "category": "Unity",
       "dependencies": [],
       "compatiblePackages": null,
       "options": []
@@ -6522,6 +6846,105 @@
       "options": []
     },
     {
+      "name": "Force Unity ARCore Enabled",
+      "description": null,
+      "default": false,
+      "category": "Unity",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Force Unity Ads Debug Mode",
+      "description": null,
+      "default": false,
+      "category": "Unity",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Force Unity Ads Initialized",
+      "description": null,
+      "default": false,
+      "category": "Unity",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Force Unity Ads Normal Mode",
+      "description": null,
+      "default": false,
+      "category": "Unity",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Force Unity Ads Not Initialized",
+      "description": null,
+      "default": false,
+      "category": "Unity",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Force Unity Ads Supported",
+      "description": null,
+      "default": false,
+      "category": "Unity",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Force Unity Auto Report Fully Drawn",
+      "description": null,
+      "default": false,
+      "category": "Unity",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Force Unity Back Button Leaves App",
+      "description": null,
+      "default": false,
+      "category": "Unity",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Force Unity Fullscreen Launch",
+      "description": null,
+      "default": false,
+      "category": "Unity",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Force Unity Services Initialized",
+      "description": null,
+      "default": false,
+      "category": "Unity",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Force Unity Services Supported",
+      "description": null,
+      "default": false,
+      "category": "Unity",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Force User Unlocked",
       "description": "Makes UserManager.isUserUnlocked() report true so direct-boot restricted features and storage become available immediately.",
       "default": false,
@@ -7091,6 +7514,15 @@
       "description": "Reports no USB devices or accessories so apps cannot fingerprint connected hardware",
       "default": false,
       "category": "Privacy",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Hide Unity Splash",
+      "description": null,
+      "default": false,
+      "category": "Unity",
       "dependencies": [],
       "compatiblePackages": null,
       "options": []
@@ -8070,6 +8502,15 @@
       "description": "Keep the status bar visible in fullscreen apps",
       "default": false,
       "category": "Interface",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Show Unity Splash",
+      "description": null,
+      "default": false,
+      "category": "Unity",
       "dependencies": [],
       "compatiblePackages": null,
       "options": []
@@ -9119,6 +9560,44 @@
       "dependencies": [],
       "compatiblePackages": null,
       "options": []
+    },
+    {
+      "name": "Spoof Unity Ads Version",
+      "description": null,
+      "default": false,
+      "category": "Unity",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": [
+        {
+          "key": "spoofUnityAdsVersionPatch",
+          "title": "Value",
+          "description": null,
+          "required": false,
+          "type": "kotlin.String",
+          "default": "2026.1000.0",
+          "values": null
+        }
+      ]
+    },
+    {
+      "name": "Spoof Unity Services Version",
+      "description": null,
+      "default": false,
+      "category": "Unity",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": [
+        {
+          "key": "spoofUnityServicesVersionPatch",
+          "title": "Value",
+          "description": null,
+          "required": false,
+          "type": "kotlin.String",
+          "default": "1.0.0",
+          "values": null
+        }
+      ]
     },
     {
       "name": "Spoof Voice Mail",
