@@ -1126,11 +1126,12 @@
       "compatiblePackages": [
         {
           "packageName": "com.bandcamp.android",
-          "name": null,
+          "name": "Bandcamp",
           "description": null,
           "apkFileType": null,
           "appIconColor": null,
           "signatures": null,
+          "formFactor": "MOBILE",
           "targets": [
             {
               "version": null,
@@ -2631,11 +2632,12 @@
       "compatiblePackages": [
         {
           "packageName": "com.bandcamp.android",
-          "name": null,
+          "name": "Bandcamp",
           "description": null,
           "apkFileType": null,
           "appIconColor": null,
           "signatures": null,
+          "formFactor": "MOBILE",
           "targets": [
             {
               "version": null,
@@ -3044,11 +3046,12 @@
       "compatiblePackages": [
         {
           "packageName": "com.bandcamp.android",
-          "name": null,
+          "name": "Bandcamp",
           "description": null,
           "apkFileType": null,
           "appIconColor": null,
           "signatures": null,
+          "formFactor": "MOBILE",
           "targets": [
             {
               "version": null,
@@ -3188,11 +3191,12 @@
       "compatiblePackages": [
         {
           "packageName": "com.bandcamp.android",
-          "name": null,
+          "name": "Bandcamp",
           "description": null,
           "apkFileType": null,
           "appIconColor": null,
           "signatures": null,
+          "formFactor": "MOBILE",
           "targets": [
             {
               "version": null,
@@ -3269,11 +3273,12 @@
       "compatiblePackages": [
         {
           "packageName": "com.bandcamp.android",
-          "name": null,
+          "name": "Bandcamp",
           "description": null,
           "apkFileType": null,
           "appIconColor": null,
           "signatures": null,
+          "formFactor": "MOBILE",
           "targets": [
             {
               "version": null,
@@ -5625,11 +5630,12 @@
       "compatiblePackages": [
         {
           "packageName": "com.bandcamp.android",
-          "name": null,
+          "name": "Bandcamp",
           "description": null,
           "apkFileType": null,
           "appIconColor": null,
           "signatures": null,
+          "formFactor": "MOBILE",
           "targets": [
             {
               "version": null,
@@ -5689,11 +5695,12 @@
       "compatiblePackages": [
         {
           "packageName": "com.bandcamp.android",
-          "name": null,
+          "name": "Bandcamp",
           "description": null,
           "apkFileType": null,
           "appIconColor": null,
           "signatures": null,
+          "formFactor": "MOBILE",
           "targets": [
             {
               "version": null,
@@ -6799,11 +6806,12 @@
       "compatiblePackages": [
         {
           "packageName": "com.bandcamp.android",
-          "name": null,
+          "name": "Bandcamp",
           "description": null,
           "apkFileType": null,
           "appIconColor": null,
           "signatures": null,
+          "formFactor": "MOBILE",
           "targets": [
             {
               "version": null,
