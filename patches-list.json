@@ -1081,10 +1081,38 @@
       ]
     },
     {
+      "name": "Add Queries Package",
+      "description": null,
+      "default": false,
+      "category": "Manifest",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": [
+        {
+          "key": "addQueriesPackageName",
+          "title": "Package name",
+          "description": null,
+          "required": true,
+          "type": "kotlin.String",
+          "default": "",
+          "values": null
+        }
+      ]
+    },
+    {
       "name": "Allow Background Activity",
       "description": "Makes ActivityManager.isBackgroundRestricted always return false so apps ignore background activity restrictions imposed by the system or user",
       "default": false,
       "category": "Allow",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Allow Backup",
+      "description": null,
+      "default": false,
+      "category": "Manifest",
       "dependencies": [],
       "compatiblePackages": null,
       "options": []
@@ -3897,6 +3925,42 @@
       "options": []
     },
     {
+      "name": "Ensure Bluetooth Permission",
+      "description": null,
+      "default": false,
+      "category": "Manifest",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Ensure Camera Permission",
+      "description": null,
+      "default": false,
+      "category": "Manifest",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Ensure Location Permission",
+      "description": null,
+      "default": false,
+      "category": "Manifest",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Ensure Microphone Permission",
+      "description": null,
+      "default": false,
+      "category": "Manifest",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Exclude From Recents",
       "description": "Hides the app from recent apps.",
       "default": false,
@@ -4752,6 +4816,15 @@
       "description": "Makes TelephonyManager.isMultiSimEnabled() report true so apps that require multiple SIMs run on single-SIM devices.",
       "default": false,
       "category": "Force",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Force Non-Resizable Activity",
+      "description": null,
+      "default": false,
+      "category": "Manifest",
       "dependencies": [],
       "compatiblePackages": null,
       "options": []
@@ -6035,6 +6108,33 @@
       "options": []
     },
     {
+      "name": "Remove AD_ID Permission",
+      "description": null,
+      "default": false,
+      "category": "Manifest",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Remove Bluetooth Permission",
+      "description": null,
+      "default": false,
+      "category": "Manifest",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Remove Camera Permission",
+      "description": null,
+      "default": false,
+      "category": "Manifest",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Remove Compatible Screens",
       "description": "Removes the <compatible-screens> block so the app is not restricted to a fixed set of screen sizes/densities.",
       "default": false,
@@ -6046,6 +6146,24 @@
     {
       "name": "Remove Internet Permission",
       "description": "Removes internet permission for offline use. Apps needing internet will crash.",
+      "default": false,
+      "category": "Manifest",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Remove Location Permission",
+      "description": null,
+      "default": false,
+      "category": "Manifest",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Remove Microphone Permission",
+      "description": null,
       "default": false,
       "category": "Manifest",
       "dependencies": [],
@@ -6104,6 +6222,44 @@
           "required": false,
           "type": "kotlin.Boolean",
           "default": true,
+          "values": null
+        }
+      ]
+    },
+    {
+      "name": "Set Max SDK Version",
+      "description": null,
+      "default": false,
+      "category": "Manifest",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": [
+        {
+          "key": "manifestmaxSdkVersion",
+          "title": "Max SDK",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Int",
+          "default": 36,
+          "values": null
+        }
+      ]
+    },
+    {
+      "name": "Set Min SDK Version",
+      "description": null,
+      "default": false,
+      "category": "Manifest",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": [
+        {
+          "key": "manifestminSdkVersion",
+          "title": "Min SDK",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Int",
+          "default": 21,
           "values": null
         }
       ]
