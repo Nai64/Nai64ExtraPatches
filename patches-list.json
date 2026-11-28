@@ -3162,6 +3162,15 @@
       "options": []
     },
     {
+      "name": "Disable Accessibility Event Send",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Disable Account Addition",
       "description": null,
       "default": false,
@@ -3171,7 +3180,25 @@
       "options": []
     },
     {
+      "name": "Disable Account Removal",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Disable Account Sync",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable Activity Finish",
       "description": null,
       "default": false,
       "category": "Disable",
@@ -3298,6 +3325,15 @@
       ]
     },
     {
+      "name": "Disable Alarm Cancellation",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Disable Alarm Scheduling",
       "description": null,
       "default": false,
@@ -3352,10 +3388,46 @@
       "options": []
     },
     {
+      "name": "Disable Audio Mode Change",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable Audio Record Release",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Disable Audio Recording",
       "description": "Drops microphone recording calls so the app cannot capture audio.",
       "default": false,
       "category": "Audio",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable Audio Routing Change",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable Auth Token Change",
+      "description": null,
+      "default": false,
+      "category": "Disable",
       "dependencies": [],
       "compatiblePackages": null,
       "options": []
@@ -3426,8 +3498,44 @@
       "options": []
     },
     {
+      "name": "Disable Biometric Authentication",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Disable Bluetooth A2DP",
       "description": "Makes AudioManager.isBluetoothA2dpOn() report false so apps that change behavior when Bluetooth audio is streaming run normally.",
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable Bluetooth A2DP Connect",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable Bluetooth Bond Cancel",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable Bluetooth Bond Removal",
+      "description": null,
       "default": false,
       "category": "Disable",
       "dependencies": [],
@@ -3446,6 +3554,33 @@
     {
       "name": "Disable Bluetooth Discovering",
       "description": "Makes BluetoothAdapter.isDiscovering() report false so apps cannot tell the adapter is in discovery mode.",
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable Bluetooth Discovery Cancel",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable Bluetooth Headset Connect",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable Bluetooth Name Change",
+      "description": null,
       "default": false,
       "category": "Disable",
       "dependencies": [],
@@ -3489,6 +3624,15 @@
       "options": []
     },
     {
+      "name": "Disable Call Answer",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Disable Camera Auto Focus",
       "description": null,
       "default": false,
@@ -3498,7 +3642,61 @@
       "options": []
     },
     {
+      "name": "Disable Camera Face Detection",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable Camera Flash",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable Camera Focus Mode",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable Camera Parameter Change",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable Camera Picture Format",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Disable Camera Preview",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable Camera Release",
       "description": null,
       "default": false,
       "category": "Disable",
@@ -3552,6 +3750,33 @@
       "options": []
     },
     {
+      "name": "Disable Device Lock",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable Device Wipe",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable Dialog Dismiss",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Disable Dialog Show",
       "description": null,
       "default": false,
@@ -3562,6 +3787,15 @@
     },
     {
       "name": "Disable Download Enqueue",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable Download Manager Remove",
       "description": null,
       "default": false,
       "category": "Disable",
@@ -3602,6 +3836,15 @@
       "description": "Adds Facebook SDK manifest switches that stop auto-initialization, automatic app event logging and advertiser ID collection at startup",
       "default": false,
       "category": "Telemetry",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable Fingerprint Authentication",
+      "description": null,
+      "default": false,
+      "category": "Disable",
       "dependencies": [],
       "compatiblePackages": null,
       "options": []
@@ -3716,6 +3959,24 @@
       "options": []
     },
     {
+      "name": "Disable Geofencing",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable Global Settings Write",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Disable Google Pay",
       "description": "Reports Google Pay as unavailable so GPay buttons and prompts never appear. Does not touch the app's own checkout flow.",
       "default": false,
@@ -3797,6 +4058,24 @@
       "options": []
     },
     {
+      "name": "Disable Input Method Show",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable Job Cancellation",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Disable Job Scheduling",
       "description": null,
       "default": false,
@@ -3815,8 +4094,26 @@
       "options": []
     },
     {
+      "name": "Disable Keyguard Dismiss",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Disable Location Requests",
       "description": "Stops the app from tracking your location.",
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable Location Single Update",
+      "description": null,
       "default": false,
       "category": "Disable",
       "dependencies": [],
@@ -3865,7 +4162,52 @@
       "options": []
     },
     {
+      "name": "Disable Media Player Release",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable Media Player Seek",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable Media Player Volume",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable Media Recorder Release",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Disable Media Recording",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable Media Scanner Disconnect",
       "description": null,
       "default": false,
       "category": "Disable",
@@ -3883,7 +4225,25 @@
       "options": []
     },
     {
+      "name": "Disable Media Session Callback",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Disable Media Session Updates",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable Microphone Mute",
       "description": null,
       "default": false,
       "category": "Disable",
@@ -3902,6 +4262,15 @@
     },
     {
       "name": "Disable Network Callback Registration",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable Network Callback Unregister",
       "description": null,
       "default": false,
       "category": "Disable",
@@ -3939,6 +4308,24 @@
     },
     {
       "name": "Disable Notification Channel Creation",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable Notification Channel Delete",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable Notification Policy Change",
       "description": null,
       "default": false,
       "category": "Disable",
@@ -4020,7 +4407,34 @@
       "options": []
     },
     {
+      "name": "Disable Package Install Abort",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Disable Package Installation",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable Package Uninstall",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable Permission Request",
       "description": null,
       "default": false,
       "category": "Disable",
@@ -4056,6 +4470,51 @@
       "options": []
     },
     {
+      "name": "Disable Popup Window Dismiss",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable Popup Window Show",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable Power Reboot",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable Process Kill",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable Process Network Bind",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Disable Quiet Mode",
       "description": "Makes UserManager.isQuietModeEnabled() report false so apps behave as if quiet mode is off.",
       "default": false,
@@ -4083,6 +4542,24 @@
       "options": []
     },
     {
+      "name": "Disable Ringer Mode Change",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable Ringer Silence",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Disable Ringtone Playback",
       "description": "Drops ringtone playback calls so ringtones stay silent.",
       "default": false,
@@ -4101,8 +4578,35 @@
       "options": []
     },
     {
+      "name": "Disable Screen Sleep",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable Scroll View Smooth Scroll",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Disable Scrollbars",
       "description": "Forces View.setVerticalScrollBarEnabled/setHorizontalScrollBarEnabled(false) so scrollbars are never drawn.",
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable Secure Settings Write",
+      "description": null,
       "default": false,
       "category": "Disable",
       "dependencies": [],
@@ -4128,6 +4632,15 @@
       "options": []
     },
     {
+      "name": "Disable Sensor Unregistration",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Disable Sensors",
       "description": "Stops the app from reading motion and orientation sensors.",
       "default": false,
@@ -4138,6 +4651,15 @@
     },
     {
       "name": "Disable Service Start",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable Settings Write",
       "description": null,
       "default": false,
       "category": "Disable",
@@ -4201,6 +4723,15 @@
       "options": []
     },
     {
+      "name": "Disable Task Background",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Disable Text-to-Speech",
       "description": "Reports text-to-speech success without playing anything so spoken prompts stay silent.",
       "default": false,
@@ -4210,8 +4741,71 @@
       "options": []
     },
     {
+      "name": "Disable Toast Cancel",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Disable Toasts",
       "description": "No-ops Toast.show() so the app cannot display toast pop-ups.",
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable URI Permission Revoke",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable Video Playback",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable View Animation",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable View Visibility Change",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable Volume Change",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable Wake Lock Release",
+      "description": null,
       "default": false,
       "category": "Disable",
       "dependencies": [],
@@ -4237,7 +4831,25 @@
       "options": []
     },
     {
+      "name": "Disable WebView Cache Clear",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Disable WebView Content Access",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable WebView Cookie Write",
       "description": null,
       "default": false,
       "category": "Disable",
@@ -4256,6 +4868,15 @@
     },
     {
       "name": "Disable WebView Geolocation",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable WebView History Clear",
       "description": null,
       "default": false,
       "category": "Disable",
@@ -4300,6 +4921,15 @@
       "options": []
     },
     {
+      "name": "Disable WebView Navigation",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Disable WebView Offscreen Pre-Raster",
       "description": null,
       "default": false,
@@ -4310,6 +4940,15 @@
     },
     {
       "name": "Disable WebView Popups",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable WebView Reload",
       "description": null,
       "default": false,
       "category": "Disable",
@@ -4372,6 +5011,60 @@
       "options": []
     },
     {
+      "name": "Disable WiFi Disconnect",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable WiFi Network Add",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable WiFi Network Enable",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable WiFi Network Remove",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable WiFi P2P Connect",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable WiFi Reconnect",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Disable WiFi Scanning",
       "description": null,
       "default": false,
@@ -4390,10 +5083,37 @@
       "options": []
     },
     {
+      "name": "Disable Window Add View",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Disable Window Blur",
       "description": "Drops window and view blur calls for sharper UI and better performance.",
       "default": false,
       "category": "Graphics",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable Window Remove View",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable Window Update View",
+      "description": null,
+      "default": false,
+      "category": "Disable",
       "dependencies": [],
       "compatiblePackages": null,
       "options": []
@@ -4663,6 +5383,24 @@
       "options": []
     },
     {
+      "name": "Ensure Foreground Service Permission",
+      "description": null,
+      "default": false,
+      "category": "Manifest",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Ensure Install Packages Permission",
+      "description": null,
+      "default": false,
+      "category": "Manifest",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Ensure Location Permission",
       "description": null,
       "default": false,
@@ -4699,6 +5437,42 @@
       "options": []
     },
     {
+      "name": "Ensure Query All Packages Permission",
+      "description": null,
+      "default": false,
+      "category": "Manifest",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Ensure Read Call Log Permission",
+      "description": null,
+      "default": false,
+      "category": "Manifest",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Ensure Read Phone State Permission",
+      "description": null,
+      "default": false,
+      "category": "Manifest",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Ensure Read SMS Permission",
+      "description": null,
+      "default": false,
+      "category": "Manifest",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Ensure Read Storage Permission",
       "description": null,
       "default": false,
@@ -4708,7 +5482,43 @@
       "options": []
     },
     {
+      "name": "Ensure Receive SMS Permission",
+      "description": null,
+      "default": false,
+      "category": "Manifest",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Ensure SMS Permission",
+      "description": null,
+      "default": false,
+      "category": "Manifest",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Ensure Vibrate Permission",
+      "description": null,
+      "default": false,
+      "category": "Manifest",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Ensure Wake Lock Permission",
+      "description": null,
+      "default": false,
+      "category": "Manifest",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Ensure Write Calendar Permission",
       "description": null,
       "default": false,
       "category": "Manifest",
@@ -6963,6 +7773,24 @@
       "options": []
     },
     {
+      "name": "Remove Foreground Service Permission",
+      "description": null,
+      "default": false,
+      "category": "Manifest",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Remove Install Packages Permission",
+      "description": null,
+      "default": false,
+      "category": "Manifest",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Remove Internet Permission",
       "description": "Removes internet permission for offline use. Apps needing internet will crash.",
       "default": false,
@@ -7036,6 +7864,42 @@
       "options": []
     },
     {
+      "name": "Remove Query All Packages Permission",
+      "description": null,
+      "default": false,
+      "category": "Manifest",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Remove Read Call Log Permission",
+      "description": null,
+      "default": false,
+      "category": "Manifest",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Remove Read Phone State Permission",
+      "description": null,
+      "default": false,
+      "category": "Manifest",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Remove Read SMS Permission",
+      "description": null,
+      "default": false,
+      "category": "Manifest",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Remove Read Storage Permission",
       "description": null,
       "default": false,
@@ -7045,7 +7909,43 @@
       "options": []
     },
     {
+      "name": "Remove Receive SMS Permission",
+      "description": null,
+      "default": false,
+      "category": "Manifest",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Remove SMS Permission",
+      "description": null,
+      "default": false,
+      "category": "Manifest",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Remove Vibrate Permission",
+      "description": null,
+      "default": false,
+      "category": "Manifest",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Remove Wake Lock Permission",
+      "description": null,
+      "default": false,
+      "category": "Manifest",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Remove Write Calendar Permission",
       "description": null,
       "default": false,
       "category": "Manifest",
