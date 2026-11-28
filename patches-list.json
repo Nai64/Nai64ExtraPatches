@@ -1233,6 +1233,15 @@
       ]
     },
     {
+      "name": "Block ACRA",
+      "description": null,
+      "default": false,
+      "category": "Telemetry",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Block APM Suites",
       "description": "Stops app performance monitoring SDKs so timings, crashes and network traces never upload",
       "default": false,
@@ -1388,10 +1397,46 @@
       ]
     },
     {
+      "name": "Block AdColony",
+      "description": null,
+      "default": false,
+      "category": "Telemetry",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Block AdMob Init",
       "description": null,
       "default": false,
       "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block Airship",
+      "description": null,
+      "default": false,
+      "category": "Telemetry",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block Amazon Ads",
+      "description": null,
+      "default": false,
+      "category": "Telemetry",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block Amplitude identity",
+      "description": null,
+      "default": false,
+      "category": "Telemetry",
       "dependencies": [],
       "compatiblePackages": null,
       "options": []
@@ -1443,10 +1488,28 @@
       ]
     },
     {
+      "name": "Block App Center",
+      "description": null,
+      "default": false,
+      "category": "Telemetry",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Block App Open Ads",
       "description": null,
       "default": false,
       "category": "Ads",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block Appodeal",
+      "description": null,
+      "default": false,
+      "category": "Telemetry",
       "dependencies": [],
       "compatiblePackages": null,
       "options": []
@@ -1507,10 +1570,55 @@
       "options": []
     },
     {
+      "name": "Block BidMachine",
+      "description": null,
+      "default": false,
+      "category": "Telemetry",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block Braze",
+      "description": null,
+      "default": false,
+      "category": "Telemetry",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block Bugsee",
+      "description": null,
+      "default": false,
+      "category": "Telemetry",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Block Chartboost Init",
       "description": null,
       "default": false,
       "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block CleverTap profiles",
+      "description": null,
+      "default": false,
+      "category": "Telemetry",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block Contentsquare",
+      "description": null,
+      "default": false,
+      "category": "Telemetry",
       "dependencies": [],
       "compatiblePackages": null,
       "options": []
@@ -1626,6 +1734,60 @@
       ]
     },
     {
+      "name": "Block Datadog",
+      "description": null,
+      "default": false,
+      "category": "Telemetry",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block Dynatrace",
+      "description": null,
+      "default": false,
+      "category": "Telemetry",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block Embrace",
+      "description": null,
+      "default": false,
+      "category": "Telemetry",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block Estimote",
+      "description": null,
+      "default": false,
+      "category": "Telemetry",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block FullStory",
+      "description": null,
+      "default": false,
+      "category": "Telemetry",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block Fyber",
+      "description": null,
+      "default": false,
+      "category": "Telemetry",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Block GMS Tracking",
       "description": "Blocks Google activity recognition and geofencing so apps cannot track movement or location zones",
       "default": false,
@@ -1654,6 +1816,24 @@
       ]
     },
     {
+      "name": "Block Gimbal",
+      "description": null,
+      "default": false,
+      "category": "Telemetry",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block HelpShift",
+      "description": null,
+      "default": false,
+      "category": "Telemetry",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Block Huawei Ads Init",
       "description": null,
       "default": false,
@@ -1665,6 +1845,24 @@
     {
       "name": "Block Huawei Analytics",
       "description": "Stops Huawei Analytics event uploads so usage never reaches Huawei servers",
+      "default": false,
+      "category": "Telemetry",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block HyprMX",
+      "description": null,
+      "default": false,
+      "category": "Telemetry",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block IAB Open Measurement",
+      "description": null,
       "default": false,
       "category": "Telemetry",
       "dependencies": [],
@@ -1699,8 +1897,35 @@
       "options": []
     },
     {
+      "name": "Block Kochava",
+      "description": null,
+      "default": false,
+      "category": "Telemetry",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block Leanplum",
+      "description": null,
+      "default": false,
+      "category": "Telemetry",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Block Legacy Analytics",
       "description": "Stops pre-Firebase Google Analytics so screen views and hits never upload",
+      "default": false,
+      "category": "Telemetry",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block Localytics",
+      "description": null,
       "default": false,
       "category": "Telemetry",
       "dependencies": [],
@@ -1763,6 +1988,15 @@
       "options": []
     },
     {
+      "name": "Block Matomo",
+      "description": null,
+      "default": false,
+      "category": "Telemetry",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Block Meta Ads Init",
       "description": null,
       "default": false,
@@ -1781,6 +2015,15 @@
       "options": []
     },
     {
+      "name": "Block Mixpanel People",
+      "description": null,
+      "default": false,
+      "category": "Telemetry",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Block MoEngage",
       "description": "Stops the MoEngage SDK so events and profile traits never reach its engagement cloud",
       "default": false,
@@ -1794,6 +2037,42 @@
       "description": null,
       "default": false,
       "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block New Relic",
+      "description": null,
+      "default": false,
+      "category": "Telemetry",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block Ogury",
+      "description": null,
+      "default": false,
+      "category": "Telemetry",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block OneSignal",
+      "description": null,
+      "default": false,
+      "category": "Telemetry",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block OpenTelemetry",
+      "description": null,
+      "default": false,
+      "category": "Telemetry",
       "dependencies": [],
       "compatiblePackages": null,
       "options": []
@@ -1900,6 +2179,24 @@
       ]
     },
     {
+      "name": "Block Radar",
+      "description": null,
+      "default": false,
+      "category": "Telemetry",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block Raygun",
+      "description": null,
+      "default": false,
+      "category": "Telemetry",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Block Rewarded Ads",
       "description": null,
       "default": false,
@@ -1913,6 +2210,15 @@
       "description": "Adds FLAG_SECURE to every activity window so the system blocks screenshots, screen recording and recents previews of the app",
       "default": false,
       "category": "Privacy",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block Sentry",
+      "description": null,
+      "default": false,
+      "category": "Telemetry",
       "dependencies": [],
       "compatiblePackages": null,
       "options": []
@@ -1982,8 +2288,53 @@
       ]
     },
     {
+      "name": "Block Shake",
+      "description": null,
+      "default": false,
+      "category": "Telemetry",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block Singular",
+      "description": null,
+      "default": false,
+      "category": "Telemetry",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block Smaato",
+      "description": null,
+      "default": false,
+      "category": "Telemetry",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block Smartlook",
+      "description": null,
+      "default": false,
+      "category": "Telemetry",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Block Snowplow",
       "description": "Stops the Snowplow tracker so structured events never reach its collectors",
+      "default": false,
+      "category": "Telemetry",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block Splunk Mint",
+      "description": null,
       "default": false,
       "category": "Telemetry",
       "dependencies": [],
@@ -2000,8 +2351,62 @@
       "options": []
     },
     {
+      "name": "Block SuperAwesome",
+      "description": null,
+      "default": false,
+      "category": "Telemetry",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block Tapjoy",
+      "description": null,
+      "default": false,
+      "category": "Telemetry",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block Tenjin",
+      "description": null,
+      "default": false,
+      "category": "Telemetry",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block TestFairy",
+      "description": null,
+      "default": false,
+      "category": "Telemetry",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Block TikTok Events",
       "description": "Stops the TikTok Events SDK so app activity never reaches TikTok for ad targeting",
+      "default": false,
+      "category": "Telemetry",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block Treasure Data",
+      "description": null,
+      "default": false,
+      "category": "Telemetry",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block UXCam",
+      "description": null,
       "default": false,
       "category": "Telemetry",
       "dependencies": [],
@@ -2036,6 +2441,15 @@
       "options": []
     },
     {
+      "name": "Block WebEngage",
+      "description": null,
+      "default": false,
+      "category": "Telemetry",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Block Yandex Ads Init",
       "description": null,
       "default": false,
@@ -2058,6 +2472,15 @@
       "description": null,
       "default": false,
       "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block mParticle",
+      "description": null,
+      "default": false,
+      "category": "Telemetry",
       "dependencies": [],
       "compatiblePackages": null,
       "options": []
