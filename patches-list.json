@@ -2603,6 +2603,15 @@
       "options": []
     },
     {
+      "name": "Disable Activity Start",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Disable Activity Transitions",
       "description": "No-ops Activity.overridePendingTransition(...) so the app's custom activity enter/exit animations are skipped.",
       "default": false,
@@ -2712,6 +2721,15 @@
       ]
     },
     {
+      "name": "Disable Alarm Scheduling",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Disable Analytics Events",
       "description": "Blocks app tracking and analytics.",
       "default": false,
@@ -2743,6 +2761,15 @@
       "description": "Keeps equalizer, bass boost and other audio effects disabled.",
       "default": false,
       "category": "Audio",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable Audio Focus Request",
+      "description": null,
+      "default": false,
+      "category": "Disable",
       "dependencies": [],
       "compatiblePackages": null,
       "options": []
@@ -2858,6 +2885,24 @@
       "options": []
     },
     {
+      "name": "Disable Broadcast Send",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable Camera Preview",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Disable Camera Shutter Sound",
       "description": "Silences the camera shutter and video-record sounds by neutralizing MediaActionSound.play(...) and Camera.playSound(...).",
       "default": false,
@@ -2889,6 +2934,15 @@
       "description": "Makes dialer tone playback report failure so keypad tones stay silent.",
       "default": false,
       "category": "Audio",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable Dialog Show",
+      "description": null,
+      "default": false,
+      "category": "Disable",
       "dependencies": [],
       "compatiblePackages": null,
       "options": []
@@ -3022,6 +3076,15 @@
       ]
     },
     {
+      "name": "Disable Foreground Service Start",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Disable Game Sounds",
       "description": "Makes SoundPool playback return an invalid stream so short game sounds stay silent.",
       "default": false,
@@ -3112,6 +3175,15 @@
       "options": []
     },
     {
+      "name": "Disable Job Scheduling",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Disable Keyboard Sound",
       "description": "Silences keyboard and system sounds.",
       "default": false,
@@ -3123,6 +3195,15 @@
     {
       "name": "Disable Location Requests",
       "description": "Stops the app from tracking your location.",
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable Location Updates",
+      "description": null,
       "default": false,
       "category": "Disable",
       "dependencies": [],
@@ -3153,6 +3234,24 @@
       ]
     },
     {
+      "name": "Disable Media Recording",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable Media Session Updates",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Disable Music Detection",
       "description": "Makes AudioManager.isMusicActive() report false so apps that react to playing music behave as if nothing is playing.",
       "default": false,
@@ -3179,6 +3278,15 @@
           "values": null
         }
       ]
+    },
+    {
+      "name": "Disable Notification Channel Creation",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
     },
     {
       "name": "Disable Notification Sound",
@@ -3317,8 +3425,26 @@
       "options": []
     },
     {
+      "name": "Disable Sensor Registration",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Disable Sensors",
       "description": "Stops the app from reading motion and orientation sensors.",
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable Service Start",
+      "description": null,
       "default": false,
       "category": "Disable",
       "dependencies": [],
@@ -3463,6 +3589,15 @@
     },
     {
       "name": "Disable WebView JavaScript",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable WebView Load",
       "description": null,
       "default": false,
       "category": "Disable",
@@ -6236,6 +6371,139 @@
       "options": []
     },
     {
+      "name": "Spoof Build Brand",
+      "description": null,
+      "default": false,
+      "category": "Spoof",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": [
+        {
+          "key": "spoofBuildBrand",
+          "title": "Brand",
+          "description": null,
+          "required": false,
+          "type": "kotlin.String",
+          "default": "generic",
+          "values": null
+        }
+      ]
+    },
+    {
+      "name": "Spoof Build Device",
+      "description": null,
+      "default": false,
+      "category": "Spoof",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": [
+        {
+          "key": "spoofBuildDevice",
+          "title": "Device",
+          "description": null,
+          "required": false,
+          "type": "kotlin.String",
+          "default": "generic",
+          "values": null
+        }
+      ]
+    },
+    {
+      "name": "Spoof Build Display",
+      "description": null,
+      "default": false,
+      "category": "Spoof",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": [
+        {
+          "key": "spoofBuildDisplay",
+          "title": "Display ID",
+          "description": null,
+          "required": false,
+          "type": "kotlin.String",
+          "default": "generic",
+          "values": null
+        }
+      ]
+    },
+    {
+      "name": "Spoof Build Host",
+      "description": null,
+      "default": false,
+      "category": "Spoof",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": [
+        {
+          "key": "spoofBuildHost",
+          "title": "Host",
+          "description": null,
+          "required": false,
+          "type": "kotlin.String",
+          "default": "localhost",
+          "values": null
+        }
+      ]
+    },
+    {
+      "name": "Spoof Build ID",
+      "description": null,
+      "default": false,
+      "category": "Spoof",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": [
+        {
+          "key": "spoofBuildId",
+          "title": "Build ID",
+          "description": null,
+          "required": false,
+          "type": "kotlin.String",
+          "default": "REL",
+          "values": null
+        }
+      ]
+    },
+    {
+      "name": "Spoof Build Manufacturer",
+      "description": null,
+      "default": false,
+      "category": "Spoof",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": [
+        {
+          "key": "spoofBuildManufacturer",
+          "title": "Manufacturer",
+          "description": null,
+          "required": false,
+          "type": "kotlin.String",
+          "default": "Generic",
+          "values": null
+        }
+      ]
+    },
+    {
+      "name": "Spoof Build Product",
+      "description": null,
+      "default": false,
+      "category": "Spoof",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": [
+        {
+          "key": "spoofBuildProduct",
+          "title": "Product",
+          "description": null,
+          "required": false,
+          "type": "kotlin.String",
+          "default": "generic",
+          "values": null
+        }
+      ]
+    },
+    {
       "name": "Spoof Build Serial",
       "description": "Reports a chosen device serial through Build.getSerial() so apps that fingerprint by serial number see a constant value.",
       "default": false,
@@ -6262,6 +6530,25 @@
       "dependencies": [],
       "compatiblePackages": null,
       "options": []
+    },
+    {
+      "name": "Spoof Build User",
+      "description": null,
+      "default": false,
+      "category": "Spoof",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": [
+        {
+          "key": "spoofBuildUser",
+          "title": "User",
+          "description": null,
+          "required": false,
+          "type": "kotlin.String",
+          "default": "android-build",
+          "values": null
+        }
+      ]
     },
     {
       "name": "Spoof CPU Architecture",
@@ -6649,6 +6936,25 @@
       "dependencies": [],
       "compatiblePackages": null,
       "options": []
+    },
+    {
+      "name": "Spoof Radio Version",
+      "description": null,
+      "default": false,
+      "category": "Spoof",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": [
+        {
+          "key": "spoofRadioVersion",
+          "title": "Radio version",
+          "description": null,
+          "required": false,
+          "type": "kotlin.String",
+          "default": "unknown",
+          "values": null
+        }
+      ]
     },
     {
       "name": "Spoof Ringer Mode",
