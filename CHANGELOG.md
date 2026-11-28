@@ -1,3 +1,9 @@
+## [1.1.1](https://github.com/Nai64/Nai64ExtraPatches/compare/1.1.0...1.1.1) (2026-11-28)
+
+### Bug Fixes
+
+* remove invalid manifest attributes ([ddf2874](https://github.com/Nai64/Nai64ExtraPatches/commit/ddf2874842fd27560d8a4cfbbec3d887227a8c35))
+
 ## [1.1.0](https://github.com/Nai64/Nai64ExtraPatches/compare/1.0.0...1.1.0) (2026-09-26)
 
 ### New Features
