@@ -3171,6 +3171,15 @@
       "options": []
     },
     {
+      "name": "Disable Account Sync",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Disable Activity Start",
       "description": null,
       "default": false,
@@ -3426,6 +3435,15 @@
       "options": []
     },
     {
+      "name": "Disable Bluetooth Bonding",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Disable Bluetooth Discovering",
       "description": "Makes BluetoothAdapter.isDiscovering() report false so apps cannot tell the adapter is in discovery mode.",
       "default": false,
@@ -3437,6 +3455,15 @@
     {
       "name": "Disable Bluetooth SCO",
       "description": "Makes AudioManager.isBluetoothScoOn() report false so apps that change behavior when a Bluetooth SCO link is active run normally.",
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable Bluetooth Toggle",
+      "description": null,
       "default": false,
       "category": "Disable",
       "dependencies": [],
@@ -3526,6 +3553,15 @@
     },
     {
       "name": "Disable Dialog Show",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable Download Enqueue",
       "description": null,
       "default": false,
       "category": "Disable",
@@ -3820,6 +3856,15 @@
       ]
     },
     {
+      "name": "Disable Media Playback",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Disable Media Recording",
       "description": null,
       "default": false,
@@ -3856,6 +3901,15 @@
       "options": []
     },
     {
+      "name": "Disable Network Callback Registration",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Disable Notification Badges",
       "description": "Remove launcher badge dots from notification channels.",
       "default": false,
@@ -3873,6 +3927,15 @@
           "values": null
         }
       ]
+    },
+    {
+      "name": "Disable Notification Cancellation",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
     },
     {
       "name": "Disable Notification Channel Creation",
@@ -3957,6 +4020,33 @@
       "options": []
     },
     {
+      "name": "Disable Package Installation",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable Phone Calls",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable Picture Taking",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Disable Popup Keyboard",
       "description": "Makes soft-keyboard requests report failure so the keyboard stops popping up.",
       "default": false,
@@ -3997,6 +4087,15 @@
       "description": "Drops ringtone playback calls so ringtones stay silent.",
       "default": false,
       "category": "Audio",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable SMS Sending",
+      "description": null,
+      "default": false,
+      "category": "Disable",
       "dependencies": [],
       "compatiblePackages": null,
       "options": []
@@ -4273,6 +4372,24 @@
       "options": []
     },
     {
+      "name": "Disable WiFi Scanning",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable WiFi Toggle",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Disable Window Blur",
       "description": "Drops window and view blur calls for sharper UI and better performance.",
       "default": false,
@@ -4492,6 +4609,15 @@
       "options": []
     },
     {
+      "name": "Ensure Activity Recognition Permission",
+      "description": null,
+      "default": false,
+      "category": "Manifest",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Ensure Bluetooth Permission",
       "description": null,
       "default": false,
@@ -4501,7 +4627,34 @@
       "options": []
     },
     {
+      "name": "Ensure Body Sensors Permission",
+      "description": null,
+      "default": false,
+      "category": "Manifest",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Ensure Calendar Permission",
+      "description": null,
+      "default": false,
+      "category": "Manifest",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Ensure Camera Permission",
+      "description": null,
+      "default": false,
+      "category": "Manifest",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Ensure Contacts Permission",
       "description": null,
       "default": false,
       "category": "Manifest",
@@ -4520,6 +4673,51 @@
     },
     {
       "name": "Ensure Microphone Permission",
+      "description": null,
+      "default": false,
+      "category": "Manifest",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Ensure Phone Permission",
+      "description": null,
+      "default": false,
+      "category": "Manifest",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Ensure Post Notifications Permission",
+      "description": null,
+      "default": false,
+      "category": "Manifest",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Ensure Read Storage Permission",
+      "description": null,
+      "default": false,
+      "category": "Manifest",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Ensure SMS Permission",
+      "description": null,
+      "default": false,
+      "category": "Manifest",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Ensure Write Storage Permission",
       "description": null,
       "default": false,
       "category": "Manifest",
@@ -6702,7 +6900,34 @@
       "options": []
     },
     {
+      "name": "Remove Activity Recognition Permission",
+      "description": null,
+      "default": false,
+      "category": "Manifest",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Remove Bluetooth Permission",
+      "description": null,
+      "default": false,
+      "category": "Manifest",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Remove Body Sensors Permission",
+      "description": null,
+      "default": false,
+      "category": "Manifest",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Remove Calendar Permission",
       "description": null,
       "default": false,
       "category": "Manifest",
@@ -6722,6 +6947,15 @@
     {
       "name": "Remove Compatible Screens",
       "description": "Removes the <compatible-screens> block so the app is not restricted to a fixed set of screen sizes/densities.",
+      "default": false,
+      "category": "Manifest",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Remove Contacts Permission",
+      "description": null,
       "default": false,
       "category": "Manifest",
       "dependencies": [],
@@ -6756,6 +6990,15 @@
       "options": []
     },
     {
+      "name": "Remove Phone Permission",
+      "description": null,
+      "default": false,
+      "category": "Manifest",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Remove Play Count Limit",
       "description": "Bandcamp: removes the free streaming play limit on unowned tralbums, so full tracks keep playing and the purchase nag never appears.",
       "default": false,
@@ -6781,6 +7024,42 @@
           ]
         }
       ],
+      "options": []
+    },
+    {
+      "name": "Remove Post Notifications Permission",
+      "description": null,
+      "default": false,
+      "category": "Manifest",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Remove Read Storage Permission",
+      "description": null,
+      "default": false,
+      "category": "Manifest",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Remove SMS Permission",
+      "description": null,
+      "default": false,
+      "category": "Manifest",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Remove Write Storage Permission",
+      "description": null,
+      "default": false,
+      "category": "Manifest",
+      "dependencies": [],
+      "compatiblePackages": null,
       "options": []
     },
     {
