@@ -3408,8 +3408,134 @@
       "options": []
     },
     {
+      "name": "Disable WebView App Cache",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable WebView Content Access",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable WebView DOM Storage",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable WebView Geolocation",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable WebView Image Loading",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable WebView Initial Focus",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable WebView JavaScript",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable WebView Offscreen Pre-Raster",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable WebView Popups",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Disable WebView Safe Browsing",
       "description": "Forces WebSettings.setSafeBrowsingEnabled(false) to disable WebView Google Safe Browsing checks (complements the callback bypass).",
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable WebView Save Form Data",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable WebView Save Password",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable WebView Wide Viewport",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable WebView Zoom",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable WebView Zoom Support",
+      "description": null,
       "default": false,
       "category": "Disable",
       "dependencies": [],
