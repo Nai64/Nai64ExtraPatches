@@ -355,22 +355,12 @@
     },
     {
       "name": "Force Resizable Activity",
-      "description": "Sets android:resizeableActivity and supportsFreeformWindowManagement so the app can run in split-screen, free-form windows, DeX, and Chromebooks",
+      "description": "Sets android:resizeableActivity so the app can run in split-screen, free-form windows, DeX, and Chromebooks",
       "default": false,
       "category": "Manifest",
       "dependencies": [],
       "compatiblePackages": null,
-      "options": [
-        {
-          "key": "freeform",
-          "title": "Enable freeform",
-          "description": "Also set supportsFreeformWindowManagement for true free-form.",
-          "required": false,
-          "type": "kotlin.Boolean",
-          "default": true,
-          "values": null
-        }
-      ]
+      "options": []
     },
     {
       "name": "Immersive Fullscreen",
