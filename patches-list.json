@@ -1360,6 +1360,15 @@
       ]
     },
     {
+      "name": "Block AdMob Init",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Block Analytics Long Tail",
       "description": "Stops smaller product analytics SDKs so events never reach their dashboards",
       "default": false,
@@ -1406,6 +1415,15 @@
       ]
     },
     {
+      "name": "Block App Open Ads",
+      "description": null,
+      "default": false,
+      "category": "Ads",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Block Attribution Extras",
       "description": "Stops smaller attribution SDKs so installs and opens are never credited to ad networks",
       "default": false,
@@ -1447,6 +1465,24 @@
       "description": "Blocks Bluetooth Low Energy scans so apps cannot track nearby beacons or accessories",
       "default": false,
       "category": "Privacy",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block Banner Ads",
+      "description": null,
+      "default": false,
+      "category": "Ads",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block Chartboost Init",
+      "description": null,
+      "default": false,
+      "category": "Disable",
       "dependencies": [],
       "compatiblePackages": null,
       "options": []
@@ -1590,6 +1626,15 @@
       ]
     },
     {
+      "name": "Block Huawei Ads Init",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Block Huawei Analytics",
       "description": "Stops Huawei Analytics event uploads so usage never reaches Huawei servers",
       "default": false,
@@ -1599,10 +1644,28 @@
       "options": []
     },
     {
+      "name": "Block InMobi Init",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Block Install Referrer",
       "description": "Blocks the Play Install Referrer API so apps cannot read which ad or link installed them",
       "default": false,
       "category": "Privacy",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block Interstitial Ads",
+      "description": null,
+      "default": false,
+      "category": "Ads",
       "dependencies": [],
       "compatiblePackages": null,
       "options": []
@@ -1654,10 +1717,64 @@
       ]
     },
     {
+      "name": "Block MAX Init",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block MREC Ads",
+      "description": null,
+      "default": false,
+      "category": "Ads",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block Meta Ads Init",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block Mintegral Init",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Block MoEngage",
       "description": "Stops the MoEngage SDK so events and profile traits never reach its engagement cloud",
       "default": false,
       "category": "Telemetry",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block MyTarget Init",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block Pangle Init",
+      "description": null,
+      "default": false,
+      "category": "Disable",
       "dependencies": [],
       "compatiblePackages": null,
       "options": []
@@ -1755,6 +1872,15 @@
       ]
     },
     {
+      "name": "Block Rewarded Ads",
+      "description": null,
+      "default": false,
+      "category": "Ads",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Block Screenshot Detection",
       "description": "Adds FLAG_SECURE to every activity window so the system blocks screenshots, screen recording and recents previews of the app",
       "default": false,
@@ -1837,6 +1963,15 @@
       "options": []
     },
     {
+      "name": "Block StartApp Init",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Block TikTok Events",
       "description": "Stops the TikTok Events SDK so app activity never reaches TikTok for ad targeting",
       "default": false,
@@ -1846,10 +1981,55 @@
       "options": []
     },
     {
+      "name": "Block Unity Ads Init",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block Vungle Init",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block Vungle Legacy Init",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block Yandex Ads Init",
+      "description": null,
+      "default": false,
+      "category": "Disable",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
       "name": "Block Yandex Metrica",
       "description": "Stops Yandex Metrica activation and event reports so usage never reaches Yandex servers",
       "default": false,
       "category": "Telemetry",
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block ironSource Init",
+      "description": null,
+      "default": false,
+      "category": "Disable",
       "dependencies": [],
       "compatiblePackages": null,
       "options": []
