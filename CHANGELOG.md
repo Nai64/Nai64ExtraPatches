@@ -1,3 +1,9 @@
+## [1.2.1](https://github.com/Nai64/Nai64ExtraPatches/compare/1.2.0...1.2.1) (2026-11-29)
+
+### Bug Fixes
+
+* clarify split patch names ([0ce1b6b](https://github.com/Nai64/Nai64ExtraPatches/commit/0ce1b6b96fe8a8afde1d3a5001bc3ed7dfe38928))
+
 ## [1.2.0](https://github.com/Nai64/Nai64ExtraPatches/compare/1.1.1...1.2.0) (2026-11-28)
 
 ### New Features
